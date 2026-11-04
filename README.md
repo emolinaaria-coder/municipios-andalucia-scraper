@@ -3,6 +3,7 @@
 Práctica 1 de **M2.851 Tipología y ciclo de vida de los datos**, Máster Universitario en Ciencia de Datos (UOC).
 
 **Autor:** Eduardo Molina Arias. Práctica realizada de forma individual.
+
 ## Descripción
 
 Scraper en Python que navega por las categorías de [Wikipedia en español](https://es.wikipedia.org) a partir de [Categoría:Municipios de Andalucía](https://es.wikipedia.org/wiki/Categor%C3%ADa:Municipios_de_Andaluc%C3%ADa). Descubre los artículos de los municipios andaluces y extrae los datos de su ficha (infobox): provincia, comarca, partido judicial, superficie, altitud, población y su año de referencia, densidad, gentilicio, código postal y coordenadas. El resultado es un CSV con una fila por municipio.
@@ -43,7 +44,7 @@ Se usan `requests` para las peticiones HTTP y `BeautifulSoup` para analizar el H
 Requiere Python 3.8 o superior.
 
 ```bash
-git clone <URL de este repositorio>
+git clone https://github.com/emolinaaria-coder/municipios-andalucia-scraper.git
 cd municipios-andalucia-scraper
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1      # Windows (PowerShell)
@@ -90,7 +91,7 @@ Si la ejecución se interrumpe (Ctrl+C, un corte de red...), basta con relanzar 
 
 ## Dataset
 
-Publicado en Zenodo con DOI: **pendiente de publicación**
+Publicado en Zenodo con DOI: [10.5281/zenodo.23952971](https://doi.org/10.5281/zenodo.23952971)
 
 El CSV está en UTF-8, separado por comas, con una fila por municipio. Los valores se guardan tal como aparecen en la ficha, con sus unidades y separadores de miles, sin limpiar. Solo las coordenadas y el año de la población se convierten a números. Cuando una celda tiene varios valores (varios gentilicios o códigos postales), se separan con «; ». Si un artículo no incluye un dato, la celda queda vacía.
 
