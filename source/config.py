@@ -38,8 +38,8 @@ ESPACIOS_EXCLUIDOS = ("Anexo:", "Categoría:", "Plantilla:", "Archivo:",
 # Wikimedia pide que los scripts se identifiquen con un User-Agent propio:
 # nombre/versión, una forma de contacto y la librería utilizada.
 # https://meta.wikimedia.org/wiki/User-Agent_policy
-# CONTACTO: correo electrónico
-CONTACTO = "emolinaaria@uoc.edu"
+CONTACTO: correo electrónico (pon el tuyo antes de ejecutar)
+CONTACTO = "tu-correo@ejemplo.com"
 
 _IDENTIFICACION = "practica academica M2.851 UOC"
 if CONTACTO:
